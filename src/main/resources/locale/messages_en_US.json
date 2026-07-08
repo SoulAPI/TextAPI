@@ -1,0 +1,5 @@
+{
+  "error.play.only-text-display": "<red>play(plugin) is only available for TEXT_DISPLAY. Use play(player, plugin) for ACTION_BAR/TITLE.",
+  "error.play.location-required": "<red>Location must be set via Builder.location() when using play(plugin)."
+}
+

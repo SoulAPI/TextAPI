@@ -1,0 +1,36 @@
+plugins {
+    id 'java'
+    id "io.canvasmc.weaver.userdev" version "2.4.5"
+}
+
+group = 'com.unfamoussoul'
+
+repositories {
+    mavenCentral()
+    maven { url = "https://maven.canvasmc.io/releases" }
+    maven {
+        url = "https://maven.canvasmc.io/snapshots"
+        mavenContent { snapshotsOnly() }
+    }
+    maven { url = "https://jitpack.io" }
+    maven { url = "https://repo.papermc.io/repository/maven-public/" }
+}
+
+dependencies {
+    paperweight.canvasDevBundle("${canvas_version}")
+    compileOnly("com.github.SoulAPI:SAPI:${sapi_version}")
+}
+
+processResources {
+    filteringCharset = "UTF-8"
+}
+
+jar {
+    archiveFileName = "TextAPI.jar"
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
